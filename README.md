@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Ghostflamez/BiLiRevert/master/BiLiRevert.user.js"><img src="https://img.shields.io/badge/安装-Tampermonkey-fb7299" alt="安装"></a>
-  <img src="https://img.shields.io/badge/version-0.1.0-00aeec" alt="version">
+  <img src="https://img.shields.io/badge/version-0.1.1-00aeec" alt="version">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.1-lightgrey" alt="license"></a>
 </p>
 
